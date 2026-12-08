@@ -2,7 +2,7 @@
 
 ## 1. Objective
 
-Build an interactive **Search Engine with a GUI** that indexes the shared documents in `dataset/docs/`, provides **Autocomplete** and **Autocorrect** for better searching, and ranks relevant results. Each group will implement their chosen Data Structures and Algorithms and submit a **Documentation Paper** describing how those algorithms work and why they were chosen.
+Build an interactive **Search Engine with a GUI** that indexes the shared documents in `dataset/docs/`, provides **Autocomplete** and **Autocorrect** for better searching, and ranks relevant results. Each group (5 members per group) will implement their chosen Data Structures and Algorithms and submit a **Documentation Paper** describing how those algorithms work and why they were chosen.
 
 ---
 
